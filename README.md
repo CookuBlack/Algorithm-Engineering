@@ -6,7 +6,7 @@
 
 
 
-![image-20260206162354715](.\assets\image-20260206162354715.png)
+![image-20260206162354715](./assets/image-20260206162354715.png)
 
 ## <a id="en-us"></a> English Documentation
 
