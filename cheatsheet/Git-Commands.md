@@ -30,10 +30,18 @@ git config --global --get 配置项名称
 ```bash
 # 初始化Git仓库
 git init
-# 关联GitHub远程仓库（替换成你的GitHub仓库HTTPS/SSH地址）✅
+# 添加当前目录下的说有文件
+git add .
+# 把文件 “正式存入” Git 仓库
+git commit -m "first commit"
+# 把当前默认分支重命名为 main
+git branch -M main
+# 关联GitHub远程仓库
 git remote add origin https://github.com/你的用户名/仓库名.git
 # 查看是否关联成功
 git remote -v
+# 推送项目到远程仓库
+git push -u origin main
 ```
 
 ### 克隆项目
