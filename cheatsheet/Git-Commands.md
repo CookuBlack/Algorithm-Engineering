@@ -269,3 +269,6 @@ git push origin feature/xxx
 # 5. 提交PR：在GitHub网页端操作，原作者合并后，你的分支就同步到原仓库了
 ```
 
+## 附录：
+
+![image-20260207170545370](./assets/image-20260207170545370.png)
